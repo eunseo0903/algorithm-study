@@ -21,7 +21,7 @@
 
 ## 🛠 Language
 
-* Python3
+* Python3 (추후 확장)
 
 ---
 
